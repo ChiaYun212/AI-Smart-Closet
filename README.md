@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AI 個人智慧衣櫃 (AI Smart Closet)
 
-# Run and deploy your AI Studio app
+## 基本資訊
+- **課號與課程名稱**：BA5077 AIoT產品發展實作
+- **學號與姓名**：113401003 朱家昀
+- **指導老師**：劉書銘、陳炫碩 老師
+- **專案構想簡報**：[AI個人智慧衣櫃專案提案.pdf](./113401003朱家昀_AIoT課程個人專案提案_AI個人智慧衣櫃.pdf)
 
-This contains everything you need to run your app locally.
+## 作品說明
+本專案「AI 個人智慧衣櫃」透過 Google AI Studio 建置，整合前後端與 Gemini 模型能力，協助使用者建立「我的數位衣櫥」、管理衣物單品，並提供衣物影像分析、色彩搭配與個人化穿搭推薦，解決日常選衣與搭配的困擾。
 
-View your app in AI Studio: https://ai.studio/apps/ab1f52d5-1705-4687-a8fc-e680cc48e9ac
+## 執行方式
+### 1. 啟動專案
+1. 下載本 Repository 的所有專案檔案至本機並解壓縮。
+2. 參考 `.env.example` 設定環境變數，填入個人的 Gemini API Key（為確保資訊安全，本公開 Repository 未包含任何金鑰或機密資料）。
+3. 安裝專案套件（`npm install` 或 `bun install`）後啟動服務（`npm run dev` 或 `bun run dev`），於瀏覽器開啟本地網址。
 
-## Run Locally
+### 2. 網頁操作流程
+1. 進入「我的數位衣櫥」主畫面，新增或管理個人衣物單品。
+2. 上傳或選取衣物項目，使用 AI 衣物分析、色彩搭配或穿搭推薦功能取得建議。
 
-**Prerequisites:**  Node.js
+## 成果證據
+- **AI Studio 專案連結**：https://ai.studio/apps/ab1f52d5-1705-4687-a8fc-e680cc48e9ac
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 與課程內容的關聯
+本專案運用課堂所學的 AIoT 與智慧應用系統架構概念，將日常穿衣需求轉化為多模態 AI 辨識、資料儲存與互動網頁應用，實踐從需求提案到原型開發的完整流程。
