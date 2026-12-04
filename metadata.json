@@ -1,0 +1,8 @@
+{
+  "name": "AI 個人智慧衣櫃",
+  "description": "韓系極簡風格的個人服飾管理與 Gemini AI 智慧穿搭推薦、色彩搭配及衣櫃分析系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

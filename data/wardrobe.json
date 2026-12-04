@@ -1,0 +1,138 @@
+[
+  {
+    "id": "WRD-1008",
+    "name": "黑色漆皮樂福鞋",
+    "category": "鞋子",
+    "primaryColor": "黑色",
+    "garmentType": "樂福鞋",
+    "styles": [
+      "韓系",
+      "簡約",
+      "學院風"
+    ],
+    "season": "四季皆宜",
+    "notes": "黑色亮面材質的平底樂福鞋，具備經典扣環細節。（原圖位置：畫面底部足部）",
+    "imageUrl": "/uploads/WRD-1008-1796285505287.jpg",
+    "originalImageUrl": "/uploads/WRD-1008-1795505425054.jpg",
+    "createdAt": "2026-11-24T07:30:25.053Z",
+    "updatedAt": "2026-12-03T08:11:45.288Z",
+    "cropRange": {
+      "top": 820,
+      "bottom": 1000,
+      "left": 250,
+      "right": 880
+    }
+  },
+  {
+    "id": "WRD-1007",
+    "name": "黑色高腰喇叭牛仔褲",
+    "category": "褲子",
+    "primaryColor": "黑色",
+    "garmentType": "喇叭褲",
+    "styles": [
+      "韓系",
+      "復古",
+      "街頭"
+    ],
+    "season": "四季皆宜",
+    "notes": "黑色高腰剪裁的微喇叭版型牛仔褲，修飾腿部線條。（原圖位置：下半身）",
+    "imageUrl": "/uploads/WRD-1007-1795506408644.jpg",
+    "originalImageUrl": "/uploads/WRD-1007-1795505425053.jpg",
+    "createdAt": "2026-11-24T07:30:25.053Z",
+    "updatedAt": "2026-11-24T07:46:48.645Z",
+    "cropRange": {
+      "top": 300,
+      "bottom": 1000
+    }
+  },
+  {
+    "id": "WRD-1001",
+    "name": "寬鬆亞麻短袖襯衫",
+    "category": "上衣",
+    "primaryColor": "米白色",
+    "garmentType": "亞麻短袖襯衫",
+    "season": "春夏",
+    "notes": "透氣親膚亞麻材質，適合單穿或作為微寬鬆外搭。",
+    "imageUrl": "/src/assets/images/garment_ivory_linen_shirt_1795139898528.jpg",
+    "createdAt": "2026-11-12T09:00:00.000Z",
+    "updatedAt": "2026-11-12T09:00:00.000Z",
+    "styles": [
+      "韓系"
+    ]
+  },
+  {
+    "id": "WRD-1002",
+    "name": "喀什米爾圓領針織衫",
+    "category": "上衣",
+    "primaryColor": "深灰色",
+    "garmentType": "圓領針織毛衣",
+    "season": "秋冬",
+    "notes": "細緻柔順針織面料，單穿俐落，疊穿襯衫領口更有層次。",
+    "imageUrl": "/src/assets/images/garment_charcoal_knit_sweater_1795139898227.jpg",
+    "createdAt": "2026-11-13T10:30:00.000Z",
+    "updatedAt": "2026-11-13T10:30:00.000Z",
+    "styles": [
+      "簡約"
+    ]
+  },
+  {
+    "id": "WRD-1003",
+    "name": "雙摺寬版西裝長褲",
+    "category": "褲子",
+    "primaryColor": "奶油杏",
+    "garmentType": "高腰西裝寬褲",
+    "season": "四季",
+    "notes": "垂墜感佳的雙打摺剪裁，修飾腿部線條且極易搭配。",
+    "imageUrl": "/src/assets/images/garment_beige_wide_trousers_1795139898369.jpg",
+    "createdAt": "2026-11-14T11:15:00.000Z",
+    "updatedAt": "2026-11-14T11:15:00.000Z",
+    "styles": [
+      "韓系"
+    ]
+  },
+  {
+    "id": "WRD-1004",
+    "name": "光澤緞面 A 字中長裙",
+    "category": "裙子",
+    "primaryColor": "米白色",
+    "garmentType": "緞面 A 字長裙",
+    "season": "四季",
+    "notes": "柔和珍珠微光澤裙身，適合約會、聚餐或優雅通勤穿搭。",
+    "imageUrl": "/src/assets/images/garment_cream_midi_skirt_1795139898835.jpg",
+    "createdAt": "2026-11-15T14:20:00.000Z",
+    "updatedAt": "2026-11-15T14:20:00.000Z",
+    "styles": [
+      "溫柔"
+    ]
+  },
+  {
+    "id": "WRD-1005",
+    "name": "經典駝色羊毛風衣外套",
+    "category": "外套",
+    "primaryColor": "駝棕色",
+    "garmentType": "雙排釦長版風衣",
+    "season": "秋冬",
+    "notes": "附同色腰帶，披上即展現韓劇感俐落氣場。",
+    "imageUrl": "/src/assets/images/garment_camel_trench_coat_1795139897666.jpg",
+    "createdAt": "2026-11-16T16:40:00.000Z",
+    "updatedAt": "2026-11-16T16:40:00.000Z",
+    "styles": [
+      "正式"
+    ]
+  },
+  {
+    "id": "WRD-1006",
+    "name": "極簡小牛皮便士樂福鞋",
+    "category": "鞋子",
+    "primaryColor": "黑色",
+    "garmentType": "皮革樂福鞋",
+    "season": "四季",
+    "notes": "低調霧面牛皮鞋身，搭配西裝褲與長裙皆能收斂整體造型。",
+    "imageUrl": "/src/assets/images/garment_black_leather_loafers_1795139897881.jpg",
+    "createdAt": "2026-11-17T08:45:00.000Z",
+    "updatedAt": "2026-11-17T08:45:00.000Z",
+    "styles": [
+      "簡約"
+    ]
+  }
+]
